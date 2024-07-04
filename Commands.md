@@ -251,3 +251,13 @@ allowUnderwater: boolean<br />
 causesFire: boolean<br />
 breaksBlocks: boolean<br />
 ***
+
+# **Disabling Actions:**
+These are actions that are triggered by entities/players, adding this tag to an entity disables the action like breaking a block.
+    `effectAdd:cancel`
+    `explosion:cancel`
+    `itemUse:cancel`
+    `itemUseOn:cancel`
+    `playerBreakBlock:cancel`
+    `playerGameModeChange:cancel`
+***
