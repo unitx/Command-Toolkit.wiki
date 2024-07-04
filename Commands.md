@@ -56,7 +56,7 @@ Does operations between slots in an inventory or between multiple inventorys<br 
 
 # **Entity Actions:**
 Here's a list of actions/properties for entities, note some actions are player or entity specific and properties will work on very few entities.
-## addEffect
+### addEffect
 Adds an effect to an entity/player<br />
 **Syntax:**  `/scriptevent unitx:addEffect <effectType: string> <duration: number>`<br /><br />
 **Options:**<br />
