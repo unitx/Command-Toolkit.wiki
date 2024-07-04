@@ -64,76 +64,71 @@ amplifier: ticks<br />
 showParticles: boolean<br />
 ***
 
-## addExperience
+### addExperience
 Gives the player experience orbs<br /><br />
 **Syntax:**  `/scriptevent unitx:addExperience <amount: number>`<br /><br />
 ***
 
-## applyImpulse
+### applyImpulse
 Applies impulse to an entity in a specified impulse vector<br /><br />
 **Syntax:**  `/scriptevent unitx:applyImpulse <strength: x y z>`<br /><br />
 ***
 
-## applyKnockback
+### applyKnockback
 Applies impulse to an entity/player in a specified direction and impulse vector<br /><br />
 **Syntax:**  `/scriptevent unitx:applyKnockback <direction: x z> <strength: x z>`<br /><br />
 ***
 
-## extinguishFire
+### extinguishFire
 Extinguishes fire from an entity/player<br /><br />
 **Syntax:**  `/scriptevent unitx:extinguishFire <useEffects: boolean>`<br /><br />
 ***
 
-## isSneaking
+### isSneaking
 Makes the entity/player sneak<br /><br />
 **Syntax:**  `/scriptevent unitx:isSneaking <isSneaking: boolean>`<br /><br />
 ***
 
 
-## nameTag
+### nameTag
 Sets the nametag of an entity/player<br /><br />
 **Syntax:**  `/scriptevent unitx:nameTag <nameTag: string>`<br /><br />
 ***
 
-## playAnimation
+### playAnimation
 Plays an animation on the entity/player<br /><br />
 **Syntax:**  `/scriptevent unitx:playAnimation <animationName: string>`<br /><br />
 **Options:**<br />
 blendOutTime: ticks<br />
 controller: string<br />
-players: target<br />
 stopExpression: string<br />
 ***
 
-## removeEffect
+### removeEffect
 Removes an effect from an entity/player<br />
 **Syntax:**  `/scriptevent unitx:removeEffect <effectType: string>`<br /><br />
 ***
 
 
 
-## setOnFire
+### setOnFire
 Sets an entity/player on fire<br />
 **Syntax:**  `/scriptevent unitx:setOnFire <seconds: number> <useEffects: boolean>`<br /><br />
 ***
 
-## setRotation
+### setRotation
 Sets the rotation of an entity<br /><br />
 **Syntax:**  `/scriptevent unitx:setRotation <rotation: x y>`<br /><br />
 ***
 
-## setSpawnPoint
+### setSpawnPoint
 Sets the spawn point of an entity/player<br /><br />
 **Syntax:**  `/scriptevent unitx:setSpawnPoint <location: x y z>`<br /><br />
 **Options:**<br />
 dimension: string<br />
 ***
 
-
-
-
-
-## teleport
+### teleport
 Teleports an entity/player<br /><br />
 **Syntax:**  `/scriptevent unitx:teleport <location: x z y>`<br /><br />
 **Options:**<br />
