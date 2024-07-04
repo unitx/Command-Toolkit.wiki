@@ -1,4 +1,4 @@
-# Item/Inventory manipulation
+# **Item/Inventory manipulation:**
 Here is a list of commands you can use to manipulate the inventories of entity, containers, and items on the ground.
 ***
 ### selectedSlotIndex
@@ -53,7 +53,7 @@ Does operations between slots in an inventory or between multiple inventorys<br 
 `/scriptevent unitx:inventory entity <operationType: string> <slotType: string> <slotId: number> block <location: x y z> <slotId: number>`<br />
 `/scriptevent unitx:inventory entity <operationType: string> <slotType: string> <slotId: number> entity <slotType: string> <slotId: number>`<br /><br />
 ***
-# Entity Actions
+# **Entity Actions:**
 Here's a list of actions/properties for entities, note some actions are player or entity specific and properties will work on very few entities.
 ## addEffect
 Adds an effect to an entity/player<br /><br />
@@ -143,7 +143,7 @@ keepVelocity: boolean<br />
 rotation: [rotation: x y]<br />
 ***
 
-# World actions:
+# **World actions:**
 These are actions that are directly related to the world and don't affect any entities directly.
 ***
 
