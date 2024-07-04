@@ -192,6 +192,29 @@ Tames diffrent mount entitys<br />
 **Syntax:**  `/scriptevent unitx:tameMount <showParticles: boolean>`<br /><br />
 ***
 
+### projectile
+Changes properties of a projectile or spawns in a new projectile <br />
+**Syntax:**  `/scriptevent unitx:prjectile [junkWord] [options]`<br /><br />
+**Options:**<br />
+airInertia: number
+catchFireOnHurt: boolean
+critParticlesOnProjectileHurt: boolean
+destroyOnProjectileHurt: boolean
+gravity: number
+hitEntitySound: string
+hitGroundSound: string
+hitParticle: string
+lightningStrikeOnHit: boolean
+liquidInertia: number
+onFireTime: number
+shouldBounceOnHit: boolean
+stopOnHit: boolean
+shoot: {x: number, y: number, z: number, uncertainty: number}
+typeId: string
+location: {x: number, y: number, z: number}
+dimesnion: string
+***
+
 # **World actions:**
 These are actions that are directly related to the world and don't affect any entities directly.
 ***
