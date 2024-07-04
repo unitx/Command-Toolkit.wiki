@@ -196,23 +196,23 @@ Tames diffrent mount entitys<br />
 Changes properties of a projectile or spawns in a new projectile <br />
 **Syntax:**  `/scriptevent unitx:prjectile [junkWord] [options]`<br /><br />
 **Options:**<br />
-airInertia: number
-catchFireOnHurt: boolean
-critParticlesOnProjectileHurt: boolean
-destroyOnProjectileHurt: boolean
-gravity: number
-hitEntitySound: string
-hitGroundSound: string
-hitParticle: string
-lightningStrikeOnHit: boolean
-liquidInertia: number
-onFireTime: number
-shouldBounceOnHit: boolean
-stopOnHit: boolean
-shoot: {x: number, y: number, z: number, uncertainty: number}
-typeId: string
-location: {x: number, y: number, z: number}
-dimesnion: string
+airInertia: number<br />
+catchFireOnHurt: boolean<br />
+critParticlesOnProjectileHurt: boolean<br />
+destroyOnProjectileHurt: boolean<br />
+gravity: number<br />
+hitEntitySound: string<br />
+hitGroundSound: string<br />
+hitParticle: string<br />
+lightningStrikeOnHit: boolean<br />
+liquidInertia: number<br />
+onFireTime: number<br />
+shouldBounceOnHit: boolean<br />
+stopOnHit: boolean<br />
+shoot: [x: number, y: number, z: number, uncertainty: number]<br />
+typeId: string<br />
+location: [x: number, y: number, z: number]<br />
+dimesnion: string<br />
 ***
 
 # **World actions:**
