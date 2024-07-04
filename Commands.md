@@ -53,6 +53,7 @@ Does operations between slots in an inventory or between multiple inventorys<br 
 `/scriptevent unitx:inventory entity <operationType: string> <slotType: string> <slotId: number> block <location: x y z> <slotId: number>`<br />
 `/scriptevent unitx:inventory entity <operationType: string> <slotType: string> <slotId: number> entity <slotType: string> <slotId: number>`<br /><br />
 ***
+
 # **Entity Actions:**
 Here's a list of actions/properties for entities, note some actions are player or entity specific and properties will work on very few entities.
 ## addEffect
