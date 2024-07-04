@@ -129,3 +129,5 @@ facingLocation: [location: x z y]<br />
 keepVelocity: boolean<br />
 rotation: [rotation: x y]<br />
 ***
+
+### Item/Inventory manipulation
