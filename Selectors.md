@@ -33,15 +33,17 @@ hasitem now supports a lot of new agruments.<br />
 `quantity=<int>` checks number of items<br />
 `candestroy=<object>` checks what canDestroy blocks that the item has<br />
 `canplaceon=<object>` checks what canPlaceOn blocks that the item has<br />
+<div>
+<code>enchantment=&lt;object&gt;</code> checks what enchantments that an item has<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;type&gt;</code> type of enchantment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>level=&lt;level&gt;</code> level of enchantment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>maxlevel=&lt;int&gt;</code> checks what the max level of enchantment can be<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>ismaxlevel=&lt;boolean&gt;</code> checks if enchantment is the max level
+</div>
 
-`enchantment=<object>` checks what enchantment that the item has<br />
-> `type=<string>` type of enchantment<br />
-> `level=<int>` level of enchantment<br />
-> `maxlevel=<int>` checks what the max level of enchantment can be<br />
-> `ismaxlevel=<boolean>` checks if enchantment is the max level<br />
-
-
-
-<p>&nbsp;&nbsp;&nbsp;&nbsp; `type=<string>` type of enchantment</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp; `type=<string>` type of enchantment</p>
+***
+### dimension
+Checks if entity is in dimension<br />
+**Syntax:** <br />
+`dimension=<string>`
 ***
