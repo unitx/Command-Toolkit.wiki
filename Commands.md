@@ -15,9 +15,9 @@ This allows for changing many of an entity's attributes like name or health.<br 
 `/scriptevent unitx:attribute <selector> nametag <string>` Changes an entities nametag property.<br /> 
 <div>
 <code>/scriptevent unitx:attribute &lt;selector&gt; health &lt;property&gt;</code> Changes an entities health propertys.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>resettodefaultvalue</code> Resets entities to the default value.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>resettomaxvalue</code> Resets entities to the max value.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>resettominvalue</code> Resets entities to the min value.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>resettodefaultvalue</code> Resets entities health to the default value.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>resettomaxvalue</code> Resets entities health to the max value.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>resettominvalue</code> Resets entities health to the min value.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>currentvalue &lt;value&gt;</code> Changes the entities health to a specified value.<br>
 </div>
 
