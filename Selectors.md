@@ -6,3 +6,12 @@ A nice change is the new @n selector from the java edition of Minecraft was adde
 
 Lastly, a pile of new selectors was added along with all of the vanilla ones which can be seen below. 
 
+***
+
+**hasitem:**
+hasitem now supports a lot of new agruments.<br />
+**Syntax:** <br />
+`keepondeath=<boolean>`<br />
+`isStackable=<boolean>`<br />
+`isStackable=<boolean>`<br />
+***
