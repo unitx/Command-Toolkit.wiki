@@ -8,10 +8,40 @@ Lastly, a pile of new selectors was added along with all of the vanilla ones whi
 
 ***
 
-**hasitem:**
+### hasitem
 hasitem now supports a lot of new agruments.<br />
 **Syntax:** <br />
-`keepondeath=<boolean>`<br />
-`isStackable=<boolean>`<br />
-`isStackable=<boolean>`<br />
+`keepondeath=<boolean>` checks if an item has the keepOnDeath component.<br />
+`stackable=<boolean>` checks if an item is stackable<br />
+`maxamount=<int>` checks what the max item stack is for the item<br />
+`lockmode=<string>` checks if an item as one of the lock modes <none slot inventory><br />
+`stackswith=<string>` checks if item stacks with second item<br />
+`tag=<string>` checks if item has tag<br />
+`damage=<int>` checks the damage of the item<br />
+`maxdamage=<int>` checks the max damage that the item can have<br />
+`canalwayseat=<boolean>` checks if item can always be eaten<br />
+`nutrition=<int>` checks the nutrition of the item<br />
+`saturation=<int>` checks the saturation of the item<br />
+`convertsto=<string>` checks what the item will become after being used<br />
+`cooldowncategory=<string>` checks if item is in cooldown category<br />
+`cooldownticks=<int>` checks the current cooldown ticks of the item<br />
+`cooldownremaining=<int>` checks time remaining for items cooldown<br />
+`bytecount=<int>` checks the items total dynamic property bite count<br />
+`property=<string>` checks if an item has a dynamic property<br />
+`name=<string>` checks an items name<br />
+`lore=<boolean>`checks an items lore<br />
+`quantity=<int>` checks number of items<br />
+`candestroy=<object>` checks what canDestroy blocks that the item has<br />
+`canplaceon=<object>` checks what canPlaceOn blocks that the item has<br />
+
+`enchantment=<object>` checks what enchantment that the item has<br />
+> `type=<string>` type of enchantment<br />
+> `level=<int>` level of enchantment<br />
+> `maxlevel=<int>` checks what the max level of enchantment can be<br />
+> `ismaxlevel=<boolean>` checks if enchantment is the max level<br />
+
+
+
+<p>&nbsp;&nbsp;&nbsp;&nbsp; `type=<string>` type of enchantment</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp; `type=<string>` type of enchantment</p>
 ***
