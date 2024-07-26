@@ -22,3 +22,27 @@ This allows for changing many of an entity's attributes like name or health.<br 
 </div>
 
 ***
+### velocity
+This gives or removes velocity from entities.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:velocity <selector> impulse <Vector: x y z>` Applys an impulse to an entity, **This does not work on players**.<br /> 
+`/scriptevent unitx:velocity <selector> knockback <Direction: x z> <Strength: x z>` Applys an knockback to an entity.<br /> 
+`/scriptevent unitx:velocity <selector> clear` Clears the an velocity from an entity, **This does not work on players**.<br /> 
+
+***
+### kill
+This acts like the normal kill command however instead of killing the entity it removes it so it leaves no drops, and there is no death animation.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:kill <selector>` Removes an entity from the world.<br /> 
+
+***
+### tamemount
+This tames mountable entities.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:tamemount <selector> <showParticles: boolean>` Tames mountable entities.<br /> 
+
+***
+### effect
+Gives an effect to an entity except using ticks instead of seconds for the effect length, this also fixes the showParticles true/false statement being flipped in the normal effect command.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:effect <selector> <type: string> <duration: ticks> <amplifier: int> <showParticles: boolean>` Gives an effect to an entity.<br /> 
