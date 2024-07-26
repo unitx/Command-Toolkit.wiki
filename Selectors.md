@@ -1,6 +1,6 @@
 When using my new implantation of commands due to how the /scriptevent command works there are a few changes to selectors
 
-## First off instead of using @ you now need to use #, so for example @p[r=5] turns into #p[r=5].
+First off instead of using @ you now need to use #, so for example @p[r=5] turns into #p[r=5].
 
 A nice change is the new @n selector from the java edition of Minecraft was added, ex #n.
 
