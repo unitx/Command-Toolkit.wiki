@@ -1,4 +1,4 @@
-Along with the addon being able to run vanilla commands the addon also has a pile of custom commands which are quite powerful.
+Along with the addon being able to run vanilla commands the addon also has a pile of custom commands which are quite powerful. These commands use the same format as vanilla commands with the expectation of an extra property [options].
 
 ***
 ### attribute
