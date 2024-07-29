@@ -59,9 +59,9 @@ Creates an explosion in the world.<br />
 **Syntax:** <br />
 <div>
 <code>/scriptevent unitx:explosion &lt;location&gt; &lt;radius: int&gt; [options]</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>waterexplosion=&lt;boolean&gt;</code> Detmines if explosion works under water.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>breaksblocks=&lt;boolean&gt;</code> Detmines if explosion breaks blocks.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>causesfire=&lt;boolean&gt;</code> Detmines if explosion causes fire<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>waterexplosion=&lt;boolean&gt;</code> Determines if explosion works under water.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>breaksblocks=&lt;boolean&gt;</code> Determines if explosion breaks blocks.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>causesfire=&lt;boolean&gt;</code> Determines if explosion causes fire<br>
 </div>
 
 ***
@@ -83,25 +83,45 @@ Creates an particle in the world.<br />
 **Syntax:** <br />
 <div>
 <code>/scriptevent unitx:particle &lt;name: string&gt; &lt;location&gt; [options]</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>rgb={object}</code> Detmines the rgb color of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>rgb={object}</code> Determines the rgb color of a particle<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;colorVariable: string&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>red=&lt;number: 0-1&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>green=&lt;number: 0-1&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>blue=&lt;number: 0-1&gt;</code><br>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>rgba={object}</code> Detmines the rgba color of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>rgba={object}</code> Determines the rgba color of a particle<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;colorVariable: string&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>red=&lt;number: 0-1&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>green=&lt;number: 0-1&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>blue=&lt;number: 0-1&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>alpha=&lt;number: 0-1&gt;</code><br>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>float={object}</code> Detmines the float of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>float={object}</code> Determines the float of a particle<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;floatVariable: string&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>value=&lt;number&gt;</code><br>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>direction={object}</code> Detmines the direction of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>direction={object}</code> Determines the direction of a particle<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;directionVariable: string&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>x=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>y=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>z=&lt;number&gt;</code><br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>speeddirection={object}</code> Determines the speed and direction of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;speedDirectionVariable: string&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>x=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>y=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>z=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>speed=&lt;number&gt;</code><br>
+</div>
+
+***
+### blocksign
+Changes a signs data.<br /> 
+**Syntax:** <br />
+<div>
+<code>/scriptevent unitx:blocksign &lt;location&gt; [options]</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>side=&lt;signSide: back/front&gt;</code> Determines what side of the sign to edit.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>waxed=&lt;boolean&gt;</code> waxes/unwaxes the sign side.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>color=&lt;textColor: black/blue/brown/cyan/gray/green/lightblue/lime/magenta/orange/pink/purple/red/silver/white/yellow&gt;</code> Changes the color of text on sign side<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>text=&lt;string&gt;</code> sets the text of the sign side.<br>
 </div>
