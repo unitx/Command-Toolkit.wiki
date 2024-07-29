@@ -83,9 +83,25 @@ Creates an particle in the world.<br />
 **Syntax:** <br />
 <div>
 <code>/scriptevent unitx:particle &lt;name: string&gt; &lt;location&gt; [options]</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>rgb={variable=&lt;string&gt;,red=&lt;number: 0-1&gt;,green=&lt;number: 0-1&gt;,blue=&lt;number: 0-1&gt;}</code> Detmines if explosion works under water.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;string&gt;</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;string&gt;</code><br>
-
-&nbsp;&nbsp;&nbsp;&nbsp;<code>causesfire=&lt;boolean&gt;</code> Detmines if explosion causes fire<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>rgb={object}</code> Detmines the rgb color of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;colorVariable: string&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>red=&lt;number: 0-1&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>green=&lt;number: 0-1&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>blue=&lt;number: 0-1&gt;</code><br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>rgba={object}</code> Detmines the rgba color of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;colorVariable: string&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>red=&lt;number: 0-1&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>green=&lt;number: 0-1&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>blue=&lt;number: 0-1&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>alpha=&lt;number: 0-1&gt;</code><br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>float={object}</code> Detmines the float of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;floatVariable: string&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>value=&lt;number&gt;</code><br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>direction={object}</code> Detmines the direction of a particle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;directionVariable: string&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>x=&lt;number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>x=&lt;number&gt;</code><br>
 </div>
