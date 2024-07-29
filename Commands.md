@@ -26,7 +26,7 @@ This allows for changing many of an entity's attributes like name or health.<br 
 This gives or removes velocity from entities.<br /> 
 **Syntax:** <br />
 `/scriptevent unitx:velocity <selector> impulse <Vector: x y z>` Applys an impulse to an entity, **This does not work on players**.<br /> 
-`/scriptevent unitx:velocity <selector> knockback <Direction: x z> <Strength: x z>` Applys an knockback to an entity.<br /> 
+`/scriptevent unitx:velocity <selector> knockback <Direction: x z> <Strength: x y>` Applys an knockback to an entity.<br /> 
 `/scriptevent unitx:velocity <selector> clear` Clears the an velocity from an entity, **This does not work on players**.<br /> 
 
 ***
@@ -46,3 +46,46 @@ This tames mountable entities.<br />
 Gives an effect to an entity except using ticks instead of seconds for the effect length, this also fixes the showParticles true/false statement being flipped in the normal effect command.<br /> 
 **Syntax:** <br />
 `/scriptevent unitx:effect <selector> <type: string> <duration: ticks> <amplifier: int> <showParticles: boolean>` Gives an effect to an entity.<br /> 
+
+***
+### rotation
+This changes an entity's rotation.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:rotation <selector> <rotation>` Changes entities rotation, **This does not work on players**.<br /> 
+
+***
+### explosion
+Creates an explosion in the world.<br /> 
+**Syntax:** <br />
+<div>
+<code>/scriptevent unitx:explosion &lt;location&gt; &lt;radius: int&gt; [options]</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>waterexplosion=&lt;boolean&gt;</code> Detmines if explosion works under water.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>breaksblocks=&lt;boolean&gt;</code> Detmines if explosion breaks blocks.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>causesfire=&lt;boolean&gt;</code> Detmines if explosion causes fire<br>
+</div>
+
+***
+### startcooldown
+This starts a cooldown for a cooldown of items for a player.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:startcooldown <selector> <category: string> <duration: int>` **This only works on players**.<br />
+
+***
+### fire
+This ignites an entity on fire or extinguish from entity fire<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:fire <selector> extinguish <effects: boolean>`<br />  
+`/scriptevent unitx:fire <selector> ignite <duration: int> <effects: boolean>`<br />  
+
+***
+### particle
+Creates an particle in the world.<br /> 
+**Syntax:** <br />
+<div>
+<code>/scriptevent unitx:particle &lt;name: string&gt; &lt;location&gt; [options]</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>rgb={variable=&lt;string&gt;,red=&lt;number: 0-1&gt;,green=&lt;number: 0-1&gt;,blue=&lt;number: 0-1&gt;}</code> Detmines if explosion works under water.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;string&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>variable=&lt;string&gt;</code><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<code>causesfire=&lt;boolean&gt;</code> Detmines if explosion causes fire<br>
+</div>
