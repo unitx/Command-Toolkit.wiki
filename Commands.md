@@ -184,3 +184,14 @@ This manipulates/creates items<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;string&gt;</code> The type of enchantment<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>level=&lt;int&gt;</code> The level of enchantment<br>
 </div>  
+
+***
+### inventory
+This manipulates an inventory of an entity/container or does operators between inventorys.<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:inventory selectedslot entity <selector> <selectedSlotIndex: 0-8>` Changes the players selected slot, **This only works on players**.<br /> 
+`/scriptevent unitx:inventory transfer <entity/block> <selector,location> <slot: string> <slotId: int> <entity/block> <selector,location> <slot: string>` Transfers an item from a slot to the first open slot.<br/> 
+`/scriptevent unitx:inventory swap <entity/block> <selector,location> <slot: string> <slotId: int> <entity/block> <selector,location> <slot: string> <slotId: int>` Swaps items between 2 inventory slots.<br/> 
+`/scriptevent unitx:inventory move <entity/block> <selector,location> <slot: string> <slotId: int> <entity/block> <selector,location> <slot: string> <slotId: int>` moves an item to a slot, replacing existing items.<br/> 
+`/scriptevent unitx:inventory clear <entity/block> <selector,location>` clears an inventory of a bock or entity.<br/> 
+`/scriptevent unitx:inventory copy <entity/block> <selector,location> <slot: string> <slotId: int> <entity/block> <selector,location> <slot: string> <slotId: int>` copys an item to a slot, replacing existing items.<br/> 
