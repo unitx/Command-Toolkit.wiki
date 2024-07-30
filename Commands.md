@@ -150,3 +150,37 @@ Summons a projectile.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>y=&lt;yVelocity: number&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>z=&lt;zVelocity: number&gt;</code><br>
 </div>
+
+***
+### item
+This manipulates/creates items<br /> 
+**Syntax:** <br />
+`/scriptevent unitx:item give <entity/block> <selector/location> <itemIdentifier: string> [options]` Adds an item to the first empty slot of an inventory. 
+`/scriptevent unitx:item replace <entity/block> <selector/location> <slot: string> <slotId: int> <itemIdentifier: string> [options]` Sets the item in a slot in an inventory.<br>
+`/scriptevent unitx:item spawn <location> <itemIdentifier: string> [options]` Spawns an item in the world.<br>
+`/scriptevent unitx:item modify <entity/block> <selector/location> <slot: string> <slotId: int> [options]` Modify existing items in an inventory.
+
+**Options:**
+<div>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>amount=&lt;int&gt;</code> Determines amount of items.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>keepondeath=&lt;boolean&gt;</code> Enables/disables keep on death on the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>lockmode=&lt;lockMode: none/slot/inventory&gt;</code> Determines lock mode of the item<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>name=&lt;string&gt;</code> Determines items display name.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>clearproperties=&lt;true&gt;</code> Clears all dynamic properties from the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>candestroy={object}</code> Determines what can destroy properties that the item has.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;blockTypeId: string&gt;</code> The type of block<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>canplaceon={object}</code> Determines what can place on properties that the item has.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;blockTypeId: string&gt;</code> The type of block<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>setproperty={object}</code> Sets a dynamic property of the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>name=&lt;string&gt;</code> The name of the dynamic property<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>value=&lt;string/number/int/boolean&gt;</code> The value of the dynamic property<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>lore=&lt;string&gt;</code> Determines items lore.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>startcooldown=&lt;string&gt;</code> **NOT DONE YET**.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>damage=&lt;int&gt;</code> Determines items damage.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>removeallenchantments=&lt;true&gt;</code> Removes all enchantments from the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>removeenchantment={object}</code> Removes a enchantment from the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;string&gt;</code> The type of enchantment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>enchantment={object}</code> Adds a enchantment from the item.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;string&gt;</code> The type of enchantment<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>level=&lt;int&gt;</code> The level of enchantment<br>
+</div>  
