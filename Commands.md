@@ -155,7 +155,7 @@ Summons a projectile.<br />
 ### item
 This manipulates/creates items<br /> 
 **Syntax:** <br />
-`/scriptevent unitx:item give <entity/block> <selector/location> <itemIdentifier: string> [options]` Adds an item to the first empty slot of an inventory. 
+`/scriptevent unitx:item give <entity/block> <selector/location> <itemIdentifier: string> [options]` Adds an item to the first empty slot of an inventory.<br>
 `/scriptevent unitx:item replace <entity/block> <selector/location> <slot: string> <slotId: int> <itemIdentifier: string> [options]` Sets the item in a slot in an inventory.<br>
 `/scriptevent unitx:item spawn <location> <itemIdentifier: string> [options]` Spawns an item in the world.<br>
 `/scriptevent unitx:item modify <entity/block> <selector/location> <slot: string> <slotId: int> [options]` Modify existing items in an inventory.
