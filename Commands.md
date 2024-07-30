@@ -120,8 +120,33 @@ Changes a signs data.<br />
 **Syntax:** <br />
 <div>
 <code>/scriptevent unitx:blocksign &lt;location&gt; [options]</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>side=&lt;signSide: back/front&gt;</code> Determines what side of the sign to edit.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>waxed=&lt;boolean&gt;</code> waxes/unwaxes the sign side.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>color=&lt;textColor: black/blue/brown/cyan/gray/green/lightblue/lime/magenta/orange/pink/purple/red/silver/white/yellow&gt;</code> Changes the color of text on sign side<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>side=&lt;signSide: 0-1&gt;</code> Determines what side of the sign to edit.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>waxed=&lt;boolean&gt;</code> waxes/unwaxes the sign.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>color=&lt;textColor: 0-16&gt;</code> Changes the color of text on sign side<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>text=&lt;string&gt;</code> sets the text of the sign side.<br>
+</div>
+
+***
+### projectile
+Summons a projectile.<br /> 
+**Syntax:** <br />
+<div>
+<code>/scriptevent unitx:projectile &lt;identifier: string&gt; &lt;location&gt; [options]</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>airinertia=&lt;int&gt;</code> Determines projectiles airinertia.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>liquidinertia=&lt;int&gt;</code> Determines projectiles liquidinertia.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>firelength=&lt;int&gt;</code> Determines for how long projectile lights entities on fire.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>critparticles=&lt;boolean&gt;</code> Determines projectiles produces critical particles.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>destroyable=&lt;boolean&gt;</code> Determines projectile gets destroyed when it hits an entity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>gravity=&lt;int&gt;</code> Determines the projectiles gravity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>hitentitysound=&lt;string&gt;</code> Determines what sound the projectile plays when it hits an entity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>hitgroundsound=&lt;string&gt;</code> Determines what sound the projectile plays when it hits the ground.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>hitparticle=&lt;string&gt;</code> Determines what particle the projectile plays when it hits.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>lightning=&lt;boolean&gt;</code> Determines if the projectile produces lightning when it hits an entity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>bounces=&lt;boolean&gt;</code> Determines if the projectile bounces off of entitys.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>stoponhit=&lt;boolean&gt;</code> Determines if the projectile stops moving when it hits an entity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>uncertainty=&lt;int&gt;</code> Determines the uncertainty of the projectile velocity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>velocity={object}</code> Determines the projectiles velocity.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>x=&lt;xVelocity: number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>y=&lt;yVelocity: number&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>z=&lt;zVelocity: number&gt;</code><br>
 </div>
