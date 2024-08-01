@@ -7,7 +7,8 @@ The first part of triggers, which include the name of "source" in the trigger na
 For the second part of triggers, when these are triggered all of the entity tags which include the <id> will be removed and 1 new tag formed as <id>:<value> will be added to the entity which will give the entity the most up-to-date tag with the value from the event. Scoreboard triggers also do the same thing instead of adding 1 to the entity's value the entity's value is set directly trigger value, with one expectation many things ingame return strings for example gamemodes return something like "adventure" so for scoreboard values these strings are converted from descending order from the Microsoft docs into numbers so "adventure" would turn into 0 on the scoreboard. The other thing to note is scoreboards only accept integers so all decimal numbers are rounded down, so that's one use for tags along with strings that cannot be converted into a number like ids of blocks. 
 
 ***
-### Button push
+### Button push<br />
+Triggers when a button is pushed by the player.<br />
 `buttonpush.source`<br />
 `buttonpush.block.x`<br />
 `buttonpush.block.y`<br />
@@ -15,39 +16,79 @@ For the second part of triggers, when these are triggered all of the entity tags
 
 ***
 ### Effect add
+[Microsoft docs](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/effect?view=minecraft-bedrock-stable)<br />
+Triggers when a new effect is added to an entity.<br />
+`effectadd.source`<br />
+`effectadd.effect.amplifier`<br />
+`effectadd.effect.duration`<br />
+`effectadd.effect.displayname`<br />
+`effectadd.effect.typeid`<br />
 
 ***
 ### Entity die
+`entitydie.damagesource.cause`<br />
+`entitydie.damagesource.entity`<br />
+`entitydie.damagesource.projectile`<br />
+`entitydie.deadentity`<br />
 
 ***
 ### Entity health changed
+`entityhealthchanged.source`<br />
+`entityhealthchanged.newvalue`<br />
+`entityhealthchanged.oldvalue`<br />
 
 ***
 ### Entity hit block
+`entityhitblock.source`<br />
+`entityhitblock.block.blockface`<br />
+`entityhitblock.block.x`<br />
+`entityhitblock.block.y`<br />
+`entityhitblock.block.z`<br />
 
 ***
 ### Entity hit entity
+`entityhitentity.damagingentity`<br />
+`entityhitentity.hitentity`<br />
 
 ***
 ### Entity hurt
+`entityhurt.damage`<br />
+`entityhurt.hurtentity`<br />
+`entityhurt.damagesource.cause`<br />
+`entityhurt.damagesource.damagingentity`<br />
+`entityhurt.damagesource.damagingprojectile`<br />
 
 ***
 ### Entity load
+`entityload.source`<br />
 
 ***
 ### Entity spawn
+`entityspawn.cause`<br />
+`entityspawn.source`<br />
 
 ***
 ### Item complete use
+`itemcompleteuse.source`<br />
+`itemcompleteuse.useduration`<br />
 
 ***
 ### Item release use
+`itemreleaseuse.source`<br />
+`itemreleaseuse.useduration`<br />
 
 ***
 ### Item start use
+`itemstartuse.source`<br />
+`itemstartuse.useduration`<br />
 
 ***
 ### Item start use on
+`itemstartuseon.source`
+`itemstartuseon.blockface`
+`itemstartuseon.block.x`
+`itemstartuseon.block.y`
+`itemstartuseon.block.z`
 
 ***
 ### Item stop use
@@ -59,7 +100,37 @@ For the second part of triggers, when these are triggered all of the entity tags
 ### Item use
 
 ***
-### Effect add
+### Item use on
 
 ***
-### Effect add
+### Lever action
+
+***
+### Player break block
+
+***
+### Player dimension change
+
+***
+### Player gamemode change
+
+***
+### Player place block
+
+***
+### Pressure plate push
+
+***
+### Tripwire trip
+
+***
+### Player spawn
+
+***
+### Projectile hit block
+
+***
+### Projectile hit entity
+
+***
+### Target block hit
