@@ -16,7 +16,7 @@ Triggers when a button is pushed by the player.<br />
 
 ***
 ### Effect add
-[Microsoft docs](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/effect?view=minecraft-bedrock-stable)<br />
+[Microsoft docs](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/effectaddafterevent?view=minecraft-bedrock-stable)<br />
 Triggers when a new effect is added to an entity.<br />
 `effectadd.source`<br />
 `effectadd.effect.amplifier`<br />
