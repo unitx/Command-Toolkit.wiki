@@ -1,0 +1,3 @@
+Along with this addon featuring powerful selectors this addon also features two ways to detect/track data. These two methods are the new unitx:datastore command and unitx:scoreboard and unitx:tag commands. On minecraft java edition along with dummy scoreboards, other types of scoreboards exist like health, so my addon adds the same concept to tags/scoreboards. 
+
+Scripts in addon on bedrock edition have something called events which trigger when certain actions are done like breaking a block, using my custom tag/scoreboard commands you can setup tags or scoreboards which track values when these actions are compleated 
