@@ -6,8 +6,60 @@ The first part of triggers, which include the name of "source" in the trigger na
 
 For the second part of triggers, when these are triggered all of the entity tags which include the <id> will be removed and 1 new tag formed as <id>:<value> will be added to the entity which will give the entity the most up-to-date tag with the value from the event. Scoreboard triggers also do the same thing instead of adding 1 to the entity's value the entity's value is set directly trigger value, with one expectation many things ingame return strings for example gamemodes return something like "adventure" so for scoreboard values these strings are converted from descending order from the Microsoft docs into numbers so "adventure" would turn into 0 on the scoreboard. The other thing to note is scoreboards only accept integers so all decimal numbers are rounded down, so that's one use for tags along with strings that cannot be converted into a number like ids of blocks. 
 
-### Button Push
+***
+### Button push
 `buttonpush.source`<br />
 `buttonpush.block.x`<br />
 `buttonpush.block.y`<br />
 `buttonpush.block.z`<br />
+
+***
+### Effect add
+
+***
+### Entity die
+
+***
+### Entity health changed
+
+***
+### Entity hit block
+
+***
+### Entity hit entity
+
+***
+### Entity hurt
+
+***
+### Entity load
+
+***
+### Entity spawn
+
+***
+### Item complete use
+
+***
+### Item release use
+
+***
+### Item start use
+
+***
+### Item start use on
+
+***
+### Item stop use
+
+***
+### Item stop use on
+
+***
+### Item use
+
+***
+### Effect add
+
+***
+### Effect add
