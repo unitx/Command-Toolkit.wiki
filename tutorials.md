@@ -1,0 +1,1 @@
+Here are some tutorials for many features that are quite are hard/impossible to make vanilla commands but are quite easy to make with this addon, these features be a guide behind how to use the different aspects of this addon.
