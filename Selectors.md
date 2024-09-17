@@ -47,3 +47,18 @@ Checks if entity is in dimension<br />
 **Syntax:** <br />
 `dimension=<string>`
 ***
+### nbt
+Checks if entities nbt data<br />
+**Syntax:** <br />
+`nbt=<object>` <br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>groundoffset=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>color=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>color2=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>scale=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>variant=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>skinid=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>pushthrough=&lt;int&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>groundoffset=&lt;int&gt;</code><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<code>flying=&lt;boolean&gt;</code><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>flying=&lt;boolean&gt;</code><br>
