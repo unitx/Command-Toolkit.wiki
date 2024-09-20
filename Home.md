@@ -1,4 +1,4 @@
-### Welcome to the Command-Toolkit wiki!
+# Welcome to the Command-Toolkit wiki!
 
 ## Quick info
 Minecraft bedrock commands have been lacking for a while and while commands have seen updates they are slow and so underpowered compared to addons. So how does this addon plan to fix this? By quite complex method, basically, this addon recodes aspects of normal commands and which allows for the addon to have it's own custom commands and selectors.  
