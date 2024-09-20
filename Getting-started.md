@@ -1,1 +1,14 @@
-test
+## Syntax logic
+To get started this addon uses the same syntax as normal commands, using objects `<object>` `[type=pig]` or nested objects `[hasitem=[{item=dirt},{item=sand}]]` along a few different data types `<string>` for things like `name=test`, `<int>` for things like `score=5`, `<number>` for things like `5.66` and `<boolean>` for logic statements for things like `property=true`. This is the standard command syntax so if you are unfamiliar with it I recommend learning about it first.<br />
+
+## Running a custom command
+Moving onto running these custom commands, each and every command will use `/scriptevent`, of which there are 2 types of vanilla and custom commands which are signified by an id and the type of command, for example, to run a vanilla /effect with my custom selectors you would do `/scriptevent vanilla:effect #a` while if you wanted to run one of my custom commands you would do `/scriptevent unitx:item`. As you can see every command needs to start with `/scriptevent` after which you use an `id` which 2 exist `unitx` for my custom commands and `vanilla` for running vanilla commands which are then separated by `:` and then the name of the command `commandName` 
+
+## Removal of conditional chain command blocks
+Chain Conditional Command blocks can no longer be used. What does this mean? Due to how `/scriptevent` works the output will always be true which means that my custom commands don't work in chain command blocks. Now this is not an issue as 99% of systems that use conditional chain command blocks can be replaced by using tags but this will require more work on your part so beware. 
+
+## Syntax changes/new features
+This addon has a lot of new and changed syntax like `@` was changed to `#`, `..` was changed to `...` which you can read about in selectors [Target Selectors](https://github.com/unitx/Command-Toolkit/wiki/Selectors), a new way to use the output of scores/tags in a command which can be found in selectors, new syntax when it comes to selectors and custom commands [New Commands & Syntax](https://github.com/unitx/Command-Toolkit/wiki/Commands), along with new scoreboard/tag types besides `dummy` scoreboards/tags [New scoreboard/tag types](https://github.com/unitx/Command-Toolkit/wiki/Event-Scoreboards-&-Tags), there is way to much to talk about here but if you are interested, read through this wiki.
+
+## Final notes
+This addon is big, compared to the script code of my popular lifesteal addon this addon is 10x times bigger so it's impossible to cover everything but I have made some tutorials that have been split into 2 sections, the first section will cover fundamentals and things you really should know about this addon and the second part will cover useful/required command features [Tutorials](https://github.com/unitx/Command-Toolkit/wiki/tutorials). SO follow these and you will be all set to start creating your own things.
