@@ -1,16 +1,21 @@
-When using my new implantation of commands due to how the /scriptevent command works there are a few changes to selectors
-
-First off instead of using @ you now need to use #, so for example @p[r=5] turns into #p[r=5].
-
-A nice change is the new @n selector from the java edition of Minecraft was added, ex #n.
-
-Lastly, a pile of new selectors was added along with all of the vanilla ones which can be seen below. 
+When using my new implantation of commands due to how the /scriptevent command works there are a few changes to selectors. First off instead of using `@` you now need to use `#`, so for example `@p[r=5]` turns into `#p[r=5]`, the @n selector from java edition has been added, and lastly again due to issues with the Minecraft's ui when using more or less then statements in commands `..` you need to use 3 dots `...` But other than those changes we move onto the new/change selectors.
 
 ***
 
 ### hasitem
-hasitem now supports a lot of new agruments.<br />
+Hasitem now supports some highly requested features like names and enchantments on items, but before all of the new options here are a few changes which are also highly requested.<br />
+
+* Hasitem can now detect empty slots by using `air` or `undefined` in the `item` field.<br />
+* Hasitem now works without fields like `item` so now you can target item stacks that are not based on the item type.<br />
+* The `location` property has lost several fields as scripts don't support them, now only supporting: `slot.armor.head`,`slot.armor.chest`,`slot.armor.legs`,`slot.armor.feet`,`slot.weapon.mainhand`,`slot.weapon.offhand`,`slot.hotbar`,`lot.inventory`,`slot.container`,`slot.cursor` but yes you did see that right the property now supports the inventory of the players cursor. 
+
+Moving onto all of the old/new fields of hasitem selector.<br />
 **Syntax:** <br />
+`item=<string>` Checks the items id.<br />
+`quantity=<int>` Checks the number of items.<br />
+`location=<string>` Targets items in a specific container.<br />
+`slot=<string>` Targets items in a specific slot.<br />
+`name=<string>` checks an items name.<br /> 
 `keepondeath=<boolean>` checks if an item has the keepOnDeath component.<br />
 `stackable=<boolean>` checks if an item is stackable<br />
 `maxamount=<int>` checks what the max item stack is for the item<br />
@@ -26,13 +31,11 @@ hasitem now supports a lot of new agruments.<br />
 `cooldowncategory=<string>` checks if item is in cooldown category<br />
 `cooldownticks=<int>` checks the current cooldown ticks of the item<br />
 `cooldownremaining=<int>` checks time remaining for items cooldown<br />
-`bytecount=<int>` checks the items total dynamic property bite count<br />
+`bytecount=<int>` checks the item total dynamic property bite count<br />
 `property=<string>` checks if an item has a dynamic property<br />
-`name=<string>` checks an items name<br />
 `lore=<boolean>`checks an items lore<br />
-`quantity=<int>` checks number of items<br />
 `candestroy=<object>` checks what canDestroy blocks that the item has<br />
-`canplaceon=<object>` checks what canPlaceOn blocks that the item has<br />
+`canplaceon=<object>` checks what canPlaceOn blocks that the item has
 <div>
 <code>enchantment=&lt;object&gt;</code> checks what enchantments that an item has<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<code>type=&lt;type&gt;</code> type of enchantment<br>
@@ -42,13 +45,9 @@ hasitem now supports a lot of new agruments.<br />
 </div>
 
 ***
-### dimension
-Checks if entity is in dimension<br />
-**Syntax:** <br />
-`dimension=<string>`
-***
+
 ### nbt
-Checks if entities nbt data<br />
+This addon can check for a lot of data, most of this data is useless for most players but to be open-ended I decided to add all of them, but to not waste space instead of new selectors all of this data has been stuck in 1 selector which is listed below.<br />
 **Syntax:** <br />
 `nbt=<object>` <br />
 &nbsp;&nbsp;&nbsp;&nbsp;<code>groundoffset=&lt;int&gt;</code><br>
@@ -137,3 +136,5 @@ Checks if entities nbt data<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>swayamplitude=&lt;int&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>swayfrequency=&lt;int&gt;</code><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>maxturn=&lt;int&gt;</code><br>
+
+***
